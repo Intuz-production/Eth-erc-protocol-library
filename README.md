@@ -1,3 +1,8 @@
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [blockchain app development](https://www.intuz.com/blockchain)
+and [custom software development](https://www.intuz.com/custom-app-development).
+<br><br>
+
 # Eth-erc-protocol-library
 NodeJS library for Ethereum, ERC20, and ERC721 integration 
 
